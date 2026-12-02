@@ -1,0 +1,19 @@
+SARAH SMITH
+Backend Developer
+
+Email: sarah@example.com
+
+EDUCATION
+B.Tech Computer Science, 2024
+
+TECHNICAL SKILLS
+Java, Python, PostgreSQL, Docker, AWS
+
+EXPERIENCE
+Developed backend microservices.
+Implemented REST APIs using Java.
+Worked with AWS cloud infrastructure.
+
+PROJECTS
+Cloud Inventory Management System
+Employee Management API

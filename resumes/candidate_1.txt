@@ -1,0 +1,16 @@
+Alex Johnson
+Python Developer
+
+Email: alex@example.com
+
+EDUCATION
+B.Tech Computer Science, 2024
+
+TECHNICAL SKILLS
+Python, Django, Flask, SQL, Git, AWS
+
+EXPERIENCE
+Developed REST APIs using Django and Flask. Built automation scripts using Python.
+
+PROJECTS
+Inventory Management System, AI Chatbot

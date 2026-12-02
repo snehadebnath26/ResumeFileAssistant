@@ -1,0 +1,20 @@
+JOHN DOE
+Software Engineer
+
+Email: john@example.com
+Phone: 9876543210
+
+EDUCATION
+B.E. Computer Science, 2025
+
+TECHNICAL SKILLS
+Python, Java, SQL, Spring Boot, React, Git
+
+EXPERIENCE
+Developed REST APIs using Spring Boot.
+Built Python automation scripts.
+Worked with MySQL databases.
+
+PROJECTS
+Resume Management System
+E-commerce Application

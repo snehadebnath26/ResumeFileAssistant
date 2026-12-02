@@ -1,0 +1,35 @@
+Candidates whose resumes mention: Python
+=============================================
+Resumes checked: 8
+Matching candidates: 6
+
+Name: Alex Johnson
+Resume: candidate_1.txt
+Skills: Python, Django, Flask, SQL, Git, AWS
+Keyword matches: 3
+---------------------------------------------
+Name: Michael Lee
+Resume: candidate_3.docx
+Skills: Python, SQL, Pandas, NumPy, Power BI
+Keyword matches: 2
+---------------------------------------------
+Name: Daniel Martin
+Resume: candidate_5.pdf
+Skills: Docker, Kubernetes, AWS, Jenkins, Linux, Python
+Keyword matches: 1
+---------------------------------------------
+Name: Olivia Taylor
+Resume: candidate_6.pdf
+Skills: Python, TensorFlow, PyTorch, Scikit-learn, SQL
+Keyword matches: 1
+---------------------------------------------
+Name: JOHN DOE
+Resume: john_doe.txt
+Skills: Python, Java, SQL, Spring Boot, React, Git
+Keyword matches: 2
+---------------------------------------------
+Name: SARAH SMITH
+Resume: sarah_smith.txt
+Skills: Java, Python, PostgreSQL, Docker, AWS
+Keyword matches: 1
+---------------------------------------------

@@ -1,0 +1,20 @@
+Candidates whose resumes mention: Java
+=============================================
+Resumes checked: 8
+Matching candidates: 3
+
+Name: Emily Brown
+Resume: candidate_2.txt
+Skills: Java, Spring Boot, MySQL, Docker, REST APIs
+Keyword matches: 3
+---------------------------------------------
+Name: JOHN DOE
+Resume: john_doe.txt
+Skills: Python, Java, SQL, Spring Boot, React, Git
+Keyword matches: 1
+---------------------------------------------
+Name: SARAH SMITH
+Resume: sarah_smith.txt
+Skills: Java, Python, PostgreSQL, Docker, AWS
+Keyword matches: 2
+---------------------------------------------

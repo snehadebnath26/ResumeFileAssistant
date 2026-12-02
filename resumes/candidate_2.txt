@@ -1,0 +1,16 @@
+Emily Brown
+Java Developer
+
+Email: emily@example.com
+
+EDUCATION
+B.E. Information Science, 2023
+
+TECHNICAL SKILLS
+Java, Spring Boot, MySQL, Docker, REST APIs
+
+EXPERIENCE
+Built backend microservices using Spring Boot and Java.
+
+PROJECTS
+Banking Application, Employee Management System
